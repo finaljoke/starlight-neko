@@ -1,0 +1,13 @@
+{
+  "name": "starlight-neko",
+  "displayName": "Starlight Neko",
+  "version": "1.0.0",
+  "description": "Original aurora starry-night & first-snow watercolor theme for Antigravity, featuring an animated 4-frame chibi starlight cat above the composer, twinkling stars, drifting snow, and swaying frosted pine fairy-light borders in paired Dark & Light modes.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "finaljoke",
+    "url": "https://github.com/finaljoke"
+  },
+  "homepage": "https://github.com/finaljoke/starlight-neko",
+  "repository": "https://github.com/finaljoke/starlight-neko"
+}

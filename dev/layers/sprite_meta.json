@@ -1,0 +1,101 @@
+{
+  "idle_open": {
+    "cell": 0,
+    "col": 0,
+    "row": 0,
+    "size": [
+      107,
+      156
+    ],
+    "scale": 0.4968,
+    "dx": 0
+  },
+  "idle_happy": {
+    "cell": 1,
+    "col": 1,
+    "row": 0,
+    "size": [
+      107,
+      156
+    ],
+    "scale": 0.4968,
+    "dx": 0
+  },
+  "run_L_stride": {
+    "cell": 2,
+    "col": 2,
+    "row": 0,
+    "size": [
+      116,
+      155
+    ],
+    "scale": 0.4968,
+    "dx": 0
+  },
+  "run_L_pass": {
+    "cell": 3,
+    "col": 3,
+    "row": 0,
+    "size": [
+      108,
+      155
+    ],
+    "scale": 0.2029,
+    "dx": -2
+  },
+  "run_R_stride": {
+    "cell": 4,
+    "col": 4,
+    "row": 0,
+    "size": [
+      105,
+      155
+    ],
+    "scale": 0.1967,
+    "dx": -2
+  },
+  "run_R_pass": {
+    "cell": 5,
+    "col": 0,
+    "row": 1,
+    "size": [
+      107,
+      155
+    ],
+    "scale": 0.201,
+    "dx": -2
+  },
+  "jump": {
+    "cell": 6,
+    "col": 1,
+    "row": 1,
+    "size": [
+      112,
+      159
+    ],
+    "scale": 0.4968,
+    "dx": 0
+  },
+  "type_1": {
+    "cell": 7,
+    "col": 2,
+    "row": 1,
+    "size": [
+      125,
+      145
+    ],
+    "scale": 0.4968,
+    "dx": 0
+  },
+  "type_2": {
+    "cell": 8,
+    "col": 3,
+    "row": 1,
+    "size": [
+      125,
+      145
+    ],
+    "scale": 0.4968,
+    "dx": 0
+  }
+}

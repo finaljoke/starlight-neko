@@ -1,0 +1,62 @@
+{
+  "id": "starlight-neko-light",
+  "label": "Starlight Neko",
+  "mode": "light",
+  "seeds": {
+    "background": "#f8f7f3",
+    "foreground": "#20273b",
+    "primary": "#4154c9",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#1b6f78",
+    "sidebar": "#eff1f7",
+    "card": "#fdfdfa",
+    "homeGlow": "#86a8e82c",
+    "border": "#7994d638",
+    "cardBorder": "#829ede56",
+    "link": "#344bc2",
+    "success": "#237455",
+    "warning": "#965d10",
+    "error": "#b83750",
+    "sidebarStrong": "#e5e9f4",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#6680c45e",
+    "cardBorderStrong": "#6680c47c"
+  },
+  "syntax": {
+    "comment": "#626e8c",
+    "punctuation": "#546180",
+    "property": "#2e3854",
+    "deleted": "#b83750",
+    "inserted": "#237455",
+    "tag": "#b53c56",
+    "constant": "#945b12",
+    "number": "#945b12",
+    "string": "#217352",
+    "attrName": "#87408a",
+    "builtin": "#186c7a",
+    "operator": "#4c597a",
+    "variable": "#20273b",
+    "attrValue": "#965d10",
+    "keyword": "#6d3eb8",
+    "function": "#344bc2",
+    "className": "#186c7a",
+    "regex": "#a63f6d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/starlight-neko-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/starlight-neko-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/starlight-neko-light-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
