@@ -8,9 +8,11 @@ Inspired by [zanedonkey/gemini-cat](https://github.com/zanedonkey/gemini-cat) (o
 
 ## Install in Three Steps
 
+Requires the Antigravity desktop app v2.42.0 or later. Antigravity Web is not supported.
+
 1. Download [starlight-neko-theme-plugin.zip](https://github.com/finaljoke/starlight-neko/releases/download/v1.0.0/starlight-neko-theme-plugin.zip) (under **Assets** on the release page).
 2. Extract the entire `starlight-neko` folder into `~/.gemini/config/plugins/`. On Windows, paste `%USERPROFILE%\.gemini\config\plugins\` into File Explorer. Confirm `starlight-neko/plugin.json` exists directly inside the plugins folder.
-3. Open **Customizations → Plugins → Starlight Neko** in Antigravity and click **Apply**. Switch between modes or revert to `Default` anytime under **Settings → Appearance → Preset**.
+3. Open **Plugins → Installed → Starlight Neko** in Antigravity (the sidebar was labeled **Customizations** in earlier versions), then click **Apply** under **Themes**. Switch between modes or revert to `Default` anytime under **Settings → Appearance → Preset**.
 
 ## Highlights
 
