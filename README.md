@@ -8,9 +8,11 @@
 
 ## 三步安装
 
+需要 Antigravity 桌面 App v2.42.0 或更新版本；网页版不支持此主题。
+
 1. 下载 [starlight-neko-theme-plugin.zip](https://github.com/finaljoke/starlight-neko/releases/download/v1.0.0/starlight-neko-theme-plugin.zip)（也可在 Releases 页面 Assets 下下载）。
 2. 将压缩包里的整个 `starlight-neko` 文件夹解压到 `~/.gemini/config/plugins/`。Windows 用户可将 `%USERPROFILE%\.gemini\config\plugins\` 粘贴到资源管理器地址栏。确认打开 `starlight-neko/` 后能直接看到 `plugin.json`。
-3. 在 Antigravity 中打开 **Customizations → Plugins → Starlight Neko**，点击 **Apply** 应用主题。之后可在 **Settings → Appearance → Preset** 随时切换深浅模式或恢复 `Default`。
+3. 在 Antigravity 中打开 **Plugins → Installed → Starlight Neko**（旧版侧栏称为 **Customizations**），在 **Themes** 中点击 **Apply** 应用主题。之后可在 **Settings → Appearance → Preset** 随时切换深浅模式或恢复 `Default`。
 
 ## 主题亮点
 
